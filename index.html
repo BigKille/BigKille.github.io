@@ -6,43 +6,21 @@
 <title>Djibril Diagne Djitté — Portfolio</title>
 <meta name="description" content="Web Developer & Data Scientist — Portfolio of Djibril Diagne Djitté">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CV3TGB1Z31"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CV3TGB1Z31');
+</script>
 <style>
-:root{
-  --accent:#2563eb;
-  --accent2:#3b82f6;
-  --accent-glow:rgba(37,99,235,0.15);
-}
-[data-theme="dark"]{
-  --bg:#0d0d0d;
-  --bg2:#141414;
-  --surface:#1a1a1a;
-  --surface2:#222222;
-  --text:#f0f0f0;
-  --muted:#8a8a8a;
-  --border:rgba(255,255,255,0.08);
-  --card:rgba(255,255,255,0.03);
-  --card-hover:rgba(255,255,255,0.06);
-  --nav-bg:rgba(13,13,13,0.85);
-  --shadow:rgba(0,0,0,0.4);
-}
-[data-theme="light"]{
-  --bg:#f4f6f9;
-  --bg2:#edf0f4;
-  --surface:#ffffff;
-  --surface2:#f0f2f5;
-  --text:#111111;
-  --muted:#666666;
-  --border:rgba(0,0,0,0.08);
-  --card:rgba(0,0,0,0.02);
-  --card-hover:rgba(0,0,0,0.04);
-  --nav-bg:rgba(244,246,249,0.9);
-  --shadow:rgba(0,0,0,0.08);
-}
+:root{--accent:#2563eb;--accent2:#3b82f6;--accent-glow:rgba(37,99,235,0.15);}
+[data-theme="dark"]{--bg:#0d0d0d;--surface:#1a1a1a;--surface2:#222222;--text:#f0f0f0;--muted:#8a8a8a;--border:rgba(255,255,255,0.08);--nav-bg:rgba(13,13,13,0.85);--shadow:rgba(0,0,0,0.4);}
+[data-theme="light"]{--bg:#f4f6f9;--surface:#ffffff;--surface2:#f0f2f5;--text:#111111;--muted:#666666;--border:rgba(0,0,0,0.08);--nav-bg:rgba(244,246,249,0.9);--shadow:rgba(0,0,0,0.08);}
 *{margin:0;padding:0;box-sizing:border-box;transition:background-color 0.3s,color 0.3s,border-color 0.3s;}
 html{scroll-behavior:smooth;}
 body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;overflow-x:hidden;}
-
-/* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--nav-bg);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:0 2.5rem;height:64px;}
 .nav-logo{font-size:18px;font-weight:800;color:var(--accent2);letter-spacing:-0.5px;}
 .nav-right{display:flex;align-items:center;gap:2rem;}
@@ -54,15 +32,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--nav-bg);bac
 .theme-btn{background:var(--surface);border:1px solid var(--border);color:var(--muted);width:36px;height:36px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;transition:all 0.2s;flex-shrink:0;}
 .theme-btn:hover{color:var(--text);border-color:var(--accent2);}
 .hamburger{display:none;background:none;border:none;color:var(--text);font-size:22px;cursor:pointer;}
-@media(max-width:640px){
-  .nav-links{display:none;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--nav-bg);padding:1.5rem 2rem;gap:1.25rem;border-bottom:1px solid var(--border);}
-  .nav-links.open{display:flex;}
-  .hamburger{display:block;}
-  nav{padding:0 1.25rem;}
-  .nav-right{gap:1rem;}
-}
-
-/* HERO */
+@media(max-width:640px){.nav-links{display:none;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--nav-bg);padding:1.5rem 2rem;gap:1.25rem;border-bottom:1px solid var(--border);}.nav-links.open{display:flex;}.hamburger{display:block;}nav{padding:0 1.25rem;}.nav-right{gap:1rem;}}
 #hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;max-width:960px;margin:0 auto;padding:80px 2rem 4rem;}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(37,99,235,0.1);border:1px solid rgba(37,99,235,0.25);border-radius:100px;padding:5px 16px;font-size:12px;color:var(--accent2);margin-bottom:2rem;width:fit-content;font-weight:500;letter-spacing:0.5px;}
 .hero-dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:blink 2s infinite;}
@@ -78,35 +48,29 @@ h1.hero-name{font-size:clamp(3rem,7vw,5rem);font-weight:900;letter-spacing:-2px;
 .btn-primary:hover{background:#1d4ed8;transform:translateY(-2px);box-shadow:0 8px 30px rgba(37,99,235,0.4);}
 .btn-outline{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);color:var(--text);padding:13px 26px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:500;transition:all 0.25s;}
 .btn-outline:hover{border-color:var(--accent2);color:var(--accent2);background:var(--accent-glow);}
-.hero-stats{display:flex;gap:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;width:fit-content;background:var(--surface);}
+.hero-stats{display:flex;border:1px solid var(--border);border-radius:16px;overflow:hidden;width:fit-content;background:var(--surface);}
 .stat{padding:1.25rem 2rem;text-align:center;border-right:1px solid var(--border);}
 .stat:last-child{border-right:none;}
 .stat-num{font-size:2rem;font-weight:900;color:var(--accent2);line-height:1;}
 .stat-label{font-size:11px;color:var(--muted);margin-top:4px;text-transform:uppercase;letter-spacing:1px;}
 @media(max-width:600px){.hero-stats{flex-direction:column;width:100%;}.stat{border-right:none;border-bottom:1px solid var(--border);}.stat:last-child{border-bottom:none;}}
-
-/* SECTION */
 .section-wrap{max-width:960px;margin:0 auto;padding:6rem 2rem;}
 .section-label{font-size:11px;text-transform:uppercase;letter-spacing:3px;color:var(--accent2);font-weight:700;margin-bottom:0.5rem;}
 .section-title{font-size:clamp(1.8rem,3.5vw,2.4rem);font-weight:800;margin-bottom:0.75rem;letter-spacing:-0.5px;}
 .section-sub{color:var(--muted);font-size:15px;margin-bottom:3.5rem;max-width:500px;}
 .divider{height:1px;background:var(--border);}
-
-/* ABOUT */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
 @media(max-width:700px){.about-grid{grid-template-columns:1fr;}}
 .about-text p{color:var(--muted);font-size:15px;line-height:1.9;margin-bottom:1rem;}
 .about-cards{display:flex;flex-direction:column;gap:12px;}
 .about-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.25rem;display:flex;align-items:center;gap:14px;transition:all 0.2s;}
-.about-card:hover{border-color:var(--accent2);box-shadow:0 0 0 1px var(--accent-glow);}
+.about-card:hover{border-color:var(--accent2);}
 .about-card-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;background:var(--accent-glow);color:var(--accent2);}
 .about-card-label{font-size:11px;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:0.5px;}
 .about-card-value{font-size:14px;font-weight:600;color:var(--text);}
 .langs{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.5rem;}
 .lang-badge{display:flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px 14px;font-size:13px;color:var(--text);}
 .lang-level{font-size:11px;color:var(--muted);margin-left:4px;}
-
-/* SKILLS */
 .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;}
 .skill-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.5rem;transition:all 0.25s;}
 .skill-card:hover{border-color:var(--accent2);transform:translateY(-2px);box-shadow:0 4px 20px var(--shadow);}
@@ -116,8 +80,6 @@ h1.hero-name{font-size:clamp(3rem,7vw,5rem);font-weight:900;letter-spacing:-2px;
 .tag{background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:4px 10px;font-size:12px;color:var(--text);}
 .tag.blue{background:rgba(37,99,235,0.1);border-color:rgba(37,99,235,0.2);color:var(--accent2);}
 .tag.steel{background:var(--surface2);border-color:var(--border);color:var(--muted);}
-
-/* TIMELINE */
 .timeline{position:relative;padding-left:2rem;}
 .timeline::before{content:'';position:absolute;left:0;top:8px;bottom:8px;width:1px;background:var(--border);}
 .tl-item{position:relative;margin-bottom:2.5rem;}
@@ -129,8 +91,6 @@ h1.hero-name{font-size:clamp(3rem,7vw,5rem);font-weight:900;letter-spacing:-2px;
 .tl-org{font-size:13px;color:var(--muted);margin-bottom:8px;}
 .tl-desc{font-size:14px;color:var(--muted);line-height:1.7;}
 .tl-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(37,99,235,0.1);border:1px solid rgba(37,99,235,0.25);border-radius:6px;padding:3px 10px;font-size:11px;color:var(--accent2);margin-bottom:8px;font-weight:600;}
-
-/* PROJECTS */
 .projects-grid{display:grid;gap:20px;}
 .project-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:2rem;transition:all 0.3s;position:relative;overflow:hidden;}
 .project-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--accent2);opacity:0;transition:opacity 0.3s;}
@@ -148,8 +108,6 @@ h1.hero-name{font-size:clamp(3rem,7vw,5rem);font-weight:900;letter-spacing:-2px;
 .project-links{display:flex;gap:10px;}
 .project-link{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--accent2);text-decoration:none;border:1px solid rgba(37,99,235,0.25);padding:6px 14px;border-radius:8px;transition:all 0.2s;font-weight:500;}
 .project-link:hover{background:var(--accent-glow);border-color:var(--accent2);}
-
-/* CONTACT */
 .contact-wrapper{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:3rem;text-align:center;margin-bottom:2.5rem;}
 .contact-wrapper h3{font-size:1.5rem;font-weight:800;margin-bottom:0.5rem;color:var(--text);}
 .contact-wrapper p{color:var(--muted);font-size:15px;margin-bottom:2rem;}
@@ -159,10 +117,8 @@ h1.hero-name{font-size:clamp(3rem,7vw,5rem);font-weight:900;letter-spacing:-2px;
 .contact-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;background:var(--accent-glow);color:var(--accent2);}
 .contact-label{font-size:11px;color:var(--muted);margin-bottom:2px;text-transform:uppercase;letter-spacing:0.5px;}
 .contact-value{font-size:13px;font-weight:600;}
-
 footer{border-top:1px solid var(--border);padding:2rem;text-align:center;color:var(--muted);font-size:13px;}
 footer span{color:var(--accent2);font-weight:700;}
-
 .reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
 </style>
@@ -188,7 +144,6 @@ footer span{color:var(--accent2);font-weight:700;}
   </div>
 </nav>
 
-<!-- HERO -->
 <div id="hero">
   <div class="hero-eyebrow"><div class="hero-dot"></div> Available for opportunities</div>
   <h1 class="hero-name">Djibril Diagne<br><span class="line2">Djitte</span></h1>
@@ -201,9 +156,9 @@ footer span{color:var(--accent2);font-weight:700;}
   </div>
   <p class="hero-bio">Web developer and aspiring Data Scientist, I am comfortable building web applications as well as analyzing and visualizing data. My goal is to use technology to create real, measurable value.</p>
   <div class="hero-ctas">
-    <a href="#projects" class="btn-primary"><i class="ti ti-folder" aria-hidden="true"></i> View Projects</a>
-    <a href="#contact" class="btn-outline"><i class="ti ti-mail" aria-hidden="true"></i> Contact Me</a>
-    <a href="https://github.com/BigKille" class="btn-outline" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> GitHub</a>
+    <a href="#projects" class="btn-primary"><i class="ti ti-folder"></i> View Projects</a>
+    <a href="#contact" class="btn-outline"><i class="ti ti-mail"></i> Contact Me</a>
+    <a href="https://github.com/BigKille" class="btn-outline" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i> GitHub</a>
   </div>
   <div class="hero-stats">
     <div class="stat"><div class="stat-num">5</div><div class="stat-label">Projects</div></div>
@@ -215,7 +170,6 @@ footer span{color:var(--accent2);font-weight:700;}
 
 <div class="divider"></div>
 
-<!-- ABOUT -->
 <div class="section-wrap" id="about">
   <div class="reveal">
     <div class="section-label">Who I am</div>
@@ -234,19 +188,19 @@ footer span{color:var(--accent2);font-weight:700;}
     </div>
     <div class="about-cards">
       <div class="about-card">
-        <div class="about-card-icon"><i class="ti ti-school" aria-hidden="true"></i></div>
+        <div class="about-card-icon"><i class="ti ti-school"></i></div>
         <div><div class="about-card-label">MSc University</div><div class="about-card-value">Marwadi University, India</div></div>
       </div>
       <div class="about-card">
-        <div class="about-card-icon"><i class="ti ti-certificate" aria-hidden="true"></i></div>
+        <div class="about-card-icon"><i class="ti ti-certificate"></i></div>
         <div><div class="about-card-label">Bachelor</div><div class="about-card-value">ISM Senegal — 2024</div></div>
       </div>
       <div class="about-card">
-        <div class="about-card-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+        <div class="about-card-icon"><i class="ti ti-map-pin"></i></div>
         <div><div class="about-card-label">Location</div><div class="about-card-value">Rajkot, Gujarat, India</div></div>
       </div>
       <div class="about-card">
-        <div class="about-card-icon"><i class="ti ti-brain" aria-hidden="true"></i></div>
+        <div class="about-card-icon"><i class="ti ti-brain"></i></div>
         <div><div class="about-card-label">Currently learning</div><div class="about-card-value">Deep Learning & RL</div></div>
       </div>
     </div>
@@ -255,7 +209,6 @@ footer span{color:var(--accent2);font-weight:700;}
 
 <div class="divider"></div>
 
-<!-- TIMELINE -->
 <div class="section-wrap" id="timeline">
   <div class="reveal">
     <div class="section-label">Journey</div>
@@ -290,7 +243,6 @@ footer span{color:var(--accent2);font-weight:700;}
 
 <div class="divider"></div>
 
-<!-- SKILLS -->
 <div class="section-wrap" id="skills">
   <div class="reveal">
     <div class="section-label">Expertise</div>
@@ -299,7 +251,7 @@ footer span{color:var(--accent2);font-weight:700;}
   </div>
   <div class="skills-grid reveal">
     <div class="skill-card">
-      <div class="skill-card-icon"><i class="ti ti-layout-2" aria-hidden="true"></i></div>
+      <div class="skill-card-icon"><i class="ti ti-layout-2"></i></div>
       <div class="skill-card-title">Web Development</div>
       <div class="skill-tags">
         <span class="tag blue">HTML/CSS</span><span class="tag blue">JavaScript</span>
@@ -308,7 +260,7 @@ footer span{color:var(--accent2);font-weight:700;}
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon"><i class="ti ti-chart-dots" aria-hidden="true"></i></div>
+      <div class="skill-card-icon"><i class="ti ti-chart-dots"></i></div>
       <div class="skill-card-title">Data Science</div>
       <div class="skill-tags">
         <span class="tag steel">Python</span><span class="tag steel">R</span>
@@ -318,14 +270,14 @@ footer span{color:var(--accent2);font-weight:700;}
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon"><i class="ti ti-database" aria-hidden="true"></i></div>
+      <div class="skill-card-icon"><i class="ti ti-database"></i></div>
       <div class="skill-card-title">Databases</div>
       <div class="skill-tags">
         <span class="tag blue">MySQL</span><span class="tag blue">PostgreSQL</span><span class="tag blue">MongoDB</span>
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon"><i class="ti ti-tools" aria-hidden="true"></i></div>
+      <div class="skill-card-icon"><i class="ti ti-tools"></i></div>
       <div class="skill-card-title">Tools & Environments</div>
       <div class="skill-tags">
         <span class="tag steel">VS Code</span><span class="tag steel">Android Studio</span>
@@ -339,7 +291,6 @@ footer span{color:var(--accent2);font-weight:700;}
 
 <div class="divider"></div>
 
-<!-- PROJECTS -->
 <div class="section-wrap" id="projects">
   <div class="reveal">
     <div class="section-label">Work</div>
@@ -355,7 +306,7 @@ footer span{color:var(--accent2);font-weight:700;}
       <p class="project-desc">Multi-branch retail e-commerce platform for a Senegalese business. Features branch management, split orders, Wave & Orange Money payment integration, mobile PWA, push notifications, and a full admin/manager dashboard.</p>
       <div class="project-tech"><span>PHP 8</span><span>MySQL</span><span>Bootstrap 5</span><span>JavaScript</span><span>PWA</span><span>Railway</span></div>
       <div class="project-links">
-        <a href="https://github.com/BigKille/etsldd-site.github.io" class="project-link" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> GitHub</a>
+        <a href="https://github.com/BigKille/etsldd-site.github.io" class="project-link" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i> GitHub</a>
       </div>
     </div>
     <div class="project-card reveal">
@@ -395,7 +346,6 @@ footer span{color:var(--accent2);font-weight:700;}
 
 <div class="divider"></div>
 
-<!-- CONTACT -->
 <div class="section-wrap" id="contact">
   <div class="reveal">
     <div class="section-label">Contact</div>
@@ -405,19 +355,19 @@ footer span{color:var(--accent2);font-weight:700;}
   <div class="contact-wrapper reveal">
     <h3>Ready to build something great?</h3>
     <p>Whether it's a web app, a data project, or just a conversation — I'm open.</p>
-    <a href="mailto:djittedjibril212@gmail.com" class="btn-primary" style="display:inline-flex;margin:0 auto;"><i class="ti ti-mail" aria-hidden="true"></i> Say Hello</a>
+    <a href="mailto:djittedjibril212@gmail.com" class="btn-primary" style="display:inline-flex;margin:0 auto;"><i class="ti ti-mail"></i> Say Hello</a>
   </div>
   <div class="contact-grid reveal">
     <a href="https://github.com/BigKille" class="contact-card" target="_blank" rel="noopener">
-      <div class="contact-icon"><i class="ti ti-brand-github" aria-hidden="true"></i></div>
+      <div class="contact-icon"><i class="ti ti-brand-github"></i></div>
       <div><div class="contact-label">GitHub</div><div class="contact-value">BigKille</div></div>
     </a>
     <a href="https://www.linkedin.com/in/djibril-diagne-djitt%C3%A9-941309264/" class="contact-card" target="_blank" rel="noopener">
-      <div class="contact-icon"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></div>
+      <div class="contact-icon"><i class="ti ti-brand-linkedin"></i></div>
       <div><div class="contact-label">LinkedIn</div><div class="contact-value">Djibril Diagne Djitte</div></div>
     </a>
     <a href="mailto:djittedjibril212@gmail.com" class="contact-card">
-      <div class="contact-icon"><i class="ti ti-mail" aria-hidden="true"></i></div>
+      <div class="contact-icon"><i class="ti ti-mail"></i></div>
       <div><div class="contact-label">Email</div><div class="contact-value">djittedjibril212@gmail.com</div></div>
     </a>
   </div>
@@ -431,32 +381,19 @@ footer span{color:var(--accent2);font-weight:700;}
 const btn = document.getElementById('themeBtn');
 const icon = document.getElementById('themeIcon');
 const html = document.documentElement;
-
 const saved = localStorage.getItem('theme') || 'dark';
 html.setAttribute('data-theme', saved);
 icon.className = saved === 'dark' ? 'ti ti-sun' : 'ti ti-moon';
-
 btn.addEventListener('click', () => {
-  const current = html.getAttribute('data-theme');
-  const next = current === 'dark' ? 'light' : 'dark';
+  const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   html.setAttribute('data-theme', next);
   localStorage.setItem('theme', next);
   icon.className = next === 'dark' ? 'ti ti-sun' : 'ti ti-moon';
 });
-
 const observer = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
 }, { threshold: 0.1 });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CV3TGB1Z31"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CV3TGB1Z31');
-</script>
-</head>
 </body>
 </html>
